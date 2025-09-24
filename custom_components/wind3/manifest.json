@@ -1,0 +1,16 @@
+{
+  "domain": "wind3",
+  "name": "Wind3",
+  "version": "0.2.0",
+  "homeassistant": "2024.8.0",
+  "documentation": "https://github.com/vincenzosuraci/wind3",
+  "dependencies": [],
+  "codeowners": [
+    "@vincenzosuraci"
+  ],
+  "integration_type": "device",
+  "issue_tracker": "https://github.com/vincenzosuraci/wind3/issues",
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}
